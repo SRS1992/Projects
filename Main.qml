@@ -10,7 +10,7 @@ ApplicationWindow {
 
     Rectangle {
         anchors.fill: parent
-        color: "blue"  // Blue background
+        color: "#00008B"  // Dark Blue background
 
         Loader {
             id: screenLoader

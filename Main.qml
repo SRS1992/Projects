@@ -1,7 +1,6 @@
-// main.qml
-import QtQuick
-import QtQuick.Controls
-import QtQuick.Layouts
+import QtQuick 2.15
+import QtQuick.Controls 2.15
+import QtQuick.Layouts 1.15
 
 ApplicationWindow {
     visible: true
@@ -11,6 +10,21 @@ ApplicationWindow {
 
     Rectangle {
         anchors.fill: parent
-        color: "#0f0f0f"
+        color: "blue"  // Blue background
+
+        Loader {
+            id: screenLoader
+            anchors.fill: parent
+            source: "qrc:/Src/Views/LoginModule/LoginScreen.qml"
+
+            onLoaded: {
+                if (item && item.loginRequested) {
+                    item.loginRequested.connect(function(username, password) {
+                        console.log("Login clicked: ", username, password)
+                        // Handle navigation or authentication
+                    })
+                }
+            }
+        }
     }
 }

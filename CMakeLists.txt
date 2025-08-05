@@ -23,6 +23,8 @@ target_link_libraries(${PROJECT_NAME}
    # CarLib             # <-- From Src/CMakeLists.txt
 )
 
+qt_policy(SET QTP0001 NEW)
+
 qt_add_qml_module(${PROJECT_NAME}
     URI Car.Infotainment
     VERSION 1.0

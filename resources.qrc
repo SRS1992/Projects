@@ -2,4 +2,7 @@
     <qresource prefix="/qt/qml/CarInfotainmentSystem">
         <file>Main.qml</file>
     </qresource>
+    <qresource prefix="/">
+        <file>Src/Views/LoginModule/LoginScreen.qml</file>
+    </qresource>
 </RCC>
